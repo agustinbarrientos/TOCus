@@ -20,6 +20,6 @@
 		"./typography": "./src/utils/typography/index.scss"
 	},
 	"dependencies": {
-		"@fontsource-variable/fredoka": "5.3.0"
+		"@fontsource-variable/fredoka": "5.3.1"
 	}
 }
