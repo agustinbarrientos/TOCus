@@ -9,20 +9,20 @@
 		"typecheck": "astro check"
 	},
 	"dependencies": {
-		"@astrojs/react": "7.1.2",
-		"@lingui/core": "6.11.0",
+		"@astrojs/react": "7.1.11",
+		"@lingui/core": "6.13.0",
 		"@tocus/theme": "workspace:*",
 		"@tocus/ui": "workspace:*",
-		"astro": "7.4.4",
+		"astro": "7.5.3",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
-		"three": "^0.187.0"
+		"three": "^0.188.0"
 	},
 	"devDependencies": {
 		"@astrojs/check": "0.9.12",
-		"@types/react": "19.3.0",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
-		"@types/three": "^0.187.0",
+		"@types/three": "^0.188.0",
 		"typescript": "npm:@typescript/typescript6@6.0.2"
 	}
 }
